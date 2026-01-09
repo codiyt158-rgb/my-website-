@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER-67 TEAM | সাইবার নিরাপত্তা ও হ্যাকিং জ্ঞান</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #0a0e17;
+            color: #e0e0e0;
+            line-height: 1.6;
+            background-image: radial-gradient(#1a2332 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #0c1427 0%, #1a1f38 100%);
+            padding: 25px 0;
+            border-bottom: 3px solid #00ffcc;
+            box-shadow: 0 5px 15px rgba(0, 255, 204, 0.2);
+        }
+        
+        .logo {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .logo h1 {
+            font-size: 2.8rem;
+            color: #00ffcc;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+        
+        .logo p {
+            color: #8a8d93;
+            font-size: 1.1rem;
+            letter-spacing: 1.5px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: #e0e0e0;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            background-color: #00ffcc;
+            color: #0a0e17;
+        }
+        
+        /* Main Content Styles */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .section {
+            background: rgba(26, 35, 50, 0.8);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            border-left: 5px solid #00ffcc;
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .section h2 {
+            color: #00ffcc;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #2a3b5c;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+        
+        .highlight {
+            color: #ff9966;
+            font-weight: 600;
+        }
+        
+        .quote {
+            font-style: italic;
+            background-color: rgba(0, 255, 204, 0.1);
+            padding: 15px;
+            border-left: 4px solid #ff9966;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        /* Cyber Shakil Section */
+        .cyber-shakil {
+            background: rgba(20, 30, 48, 0.9);
+            border-left-color: #ff3366;
+        }
+        
+        .cyber-shakil h2 {
+            color: #ff3366;
+        }
+        
+        /* Team Members */
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .member {
+            background-color: #1a2332;
+            padding: 15px;
+            border-radius: 8px;
+            width: 180px;
+            text-align: center;
+            border-top: 3px solid #00ffcc;
+        }
+        
+        .member h4 {
+            color: #00ffcc;
+            margin-bottom: 5px;
+        }
+        
+        .member p {
+            color: #8a8d93;
+            font-size: 0.9rem;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background-color: #0c1427;
+            padding: 30px 0;
+            margin-top: 50px;
+            border-top: 3px solid #2a3b5c;
+            text-align: center;
+        }
+        
+        footer p {
+            color: #8a8d93;
+            margin-bottom: 10px;
+        }
+        
+        .warning {
+            color: #ff9966;
+            font-weight: 600;
+            font-size: 0.9rem;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 15px;
+            background-color: rgba(255, 153, 102, 0.1);
+            border-radius: 5px;
+        }
+        
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .full-width {
+                grid-column: 1 / span 2;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .logo h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul li {
+                margin: 5px 10px;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>CYBER-67 TEAM</h1>
+                <p>সাইবার নিরাপত্তা জ্ঞান ও গবেষণা কেন্দ্র</p>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#about">টিম পরিচিতি</a></li>
+                    <li><a href="#ethical">ইথিক্যাল হ্যাকিং</a></li>
+                    <li><a href="#virus">ভাইরাস</a></li>
+                    <li><a href="#shakil">সাইবার শাকিল</a></li>
+                    <li><a href="#silence">নিরবতা</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- About CYBER-67 TEAM -->
+            <section id="about" class="section full-width">
+                <h2>CYBER-67 TEAM পরিচিতি</h2>
+                <p><span class="highlight">CYBER-67 TEAM</span> হলো বাংলাদেশের অন্যতম শীর্ষস্থানীয় সাইবার সিকিউরিটি রিসার্চ টিম। আমরা সাইবার নিরাপত্তা জ্ঞান ছড়িয়ে দেওয়া, নতুন থ্রেট সম্পর্কে সচেতনতা তৈরি করা এবং ইথিক্যাল হ্যাকিং শেখানোর কাজ করছি।</p>
+                
+                <p>আমাদের টিম বিভিন্ন এক্সপার্ট হ্যাকার, সাইবার সিকিউরিটি রিসার্চার এবং নেটওয়ার্ক স্পেশালিস্টদের নিয়ে গঠিত। আমরা নিয়মিতভাবে বিভিন্ন সেমিনার, ওয়ার্কশপ এবং ট্রেনিং সেশনের আয়োজন করি যেখানে নতুনদের সাইবার নিরাপত্তার জগতে প্রবেশ করতে সাহায্য করি।</p>
+                
+                <div class="quote">
+                    "জ্ঞানই শক্তি, বিশেষ করে যখন এটি সাইবার নিরাপত্তার কথা আসে। CYBER-67 TEAM এর লক্ষ্য হলো এই জ্ঞান সবার মাঝে ছড়িয়ে দেওয়া।"
+                </div>
+                
+                <div class="team-members">
+                    <div class="member">
+                        <h4>ক্রিপ্টো মাস্টার</h4>
+                        <p>এনক্রিপশন বিশেষজ্ঞ</p>
+                    </div>
+                    <div class="member">
+                        <h4>নেটওয়ার্ক নিনজা</h4>
+                        <p>নেটওয়ার্ক সিকিউরিটি এক্সপার্ট</p>
+                    </div>
+                    <div class="member">
+                        <h4>বাগ বাউন্টি</h4>
+                        <p>ভালনারেবিলিটি রিসার্চার</p>
+                    </div>
+                    <div class="member">
+                        <h4>ডেটা গার্ডিয়ান</h4>
+                        <p>ডেটা প্রোটেকশন এক্সপার্ট</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Ethical Hacking Section -->
+            <section id="ethical" class="section">
+                <h2>ইথিক্যাল হ্যাকিং নিয়ে কথা</h2>
+                <p><span class="highlight">ইথিক্যাল হ্যাকিং</span> হলো বৈধ উপায়ে কম্পিউটার সিস্টেম, নেটওয়ার্ক বা ওয়েব অ্যাপ্লিকেশনের দুর্বলতা খুঁজে বের করা এবং সেগুলো সংশোধন করা। ইথিক্যাল হ্যাকাররা সিস্টেম মালিকের অনুমতি নিয়ে কাজ করেন এবং তাদের উদ্দেশ্য হলো সিস্টেমের নিরাপত্তা বৃদ্ধি করা।</p>
+                
+                <p>ইথিক্যাল হ্যাকার হওয়ার জন্য আপনাকে প্রথমে প্রোগ্রামিং ল্যাংগুয়েজ (Python, C, JavaScript), নেটওয়ার্কিং, অপারেটিং সিস্টেম, ওয়েব টেকনোলজি এবং ডাটাবেজ ম্যানেজমেন্ট সম্পর্কে জ্ঞান রাখতে হবে। এরপর বিভিন্ন টুলস এবং টেকনিক যেমন: Nmap, Metasploit, Wireshark, Burp Suite ইত্যাদি শিখতে হবে।</p>
+                
+                <p>ইথিক্যাল হ্যাকিং শিখতে হলে আপনাকে ধৈর্য্য ধরতে হবে, কারণ এটি কোনো রাতারাতি শেখার বিষয় নয়। প্রতিদিন নতুন কিছু শিখতে হবে, ল্যাব সেটআপ করতে হবে, এবং বিভিন্ন CTF (Capture The Flag) চ্যালেঞ্জ সমাধান করতে হবে।</p>
+            </section>
+            
+            <!-- Virus Section -->
+            <section id="virus" class="section">
+                <h2>ভাইরাস ও ম্যালওয়্যার</h2>
+                <p><span class="highlight">কম্পিউটার ভাইরাস</span> হলো এক ধরনের ম্যালিসিয়াস সফ্টওয়্যার যা ব্যবহারকারীর অনুমতি বা জ্ঞান ছাড়াই কম্পিউটারে প্রবেশ করে এবং নিজের কপি তৈরি করতে পারে। ভাইরাস সাধারণত অন্য ফাইলের সাথে সংযুক্ত হয়ে ছড়ায় এবং সিস্টেমের ক্ষতি করে।</p>
+                
+                <p>বর্তমানে বিভিন্ন ধরনের ম্যালওয়্যার তৈরি হয়েছে: ট্রোজান হর্স, ওয়ার্মস, র্যানসমওয়্যার, স্পাইওয়্যার, অ্যাডওয়্যার ইত্যাদি। প্রতিটি ম্যালওয়্যার বিভিন্নভাবে কাজ করে এবং বিভিন্ন ক্ষতি করতে পারে। যেমন র্যানসমওয়্যার আপনার ফাইল এনক্রিপ্ট করে মুক্তিপণ দাবি করে।</p>
+                
+                <p>ভাইরাস থেকে বাঁচতে আপনাকে অবশ্যই অ্যান্টিভাইরাস সফটওয়্যার ব্যবহার করতে হবে, অজানা লিংক ক্লিক করা থেকে বিরত থাকতে হবে, সন্দেহজনক ইমেইল অ্যাটাচমেন্ট খুলবেন না, এবং নিয়মিত সিস্টেম আপডেট রাখতে হবে।</p>
+                
+                <div class="quote">
+                    "ভাইরাস শুধু আপনার কম্পিউটারের জন্য নয়, আপনার ব্যক্তিগত তথ্যের জন্যও হুমকি। সচেতনতাই হলো প্রধান প্রতিরোধ ব্যবস্থা।"
+                </div>
+            </section>
+            
+            <!-- Cyber Shakil Section -->
+            <section id="shakil" class="section cyber-shakil">
+                <h2>CYBER SHAKIL এর কথা</h2>
+                <p><span class="highlight">সাইবার শাকিল</span> হলো বাংলাদেশের সাইবার জগতের এক পরিচিত নাম। তার কার্যক্রম সাইবার নিরাপত্তা সচেতনতা বৃদ্ধি এবং নতুন হ্যাকারদের প্রশিক্ষণ দেওয়ার ক্ষেত্রে উল্লেখযোগ্য। সাইবার শাকিল ইথিক্যাল হ্যাকিং এর বিভিন্ন দিক সম্পর্কে টিউটোরিয়াল প্রদান করে এবং লোকদের কীভাবে নিরাপদে অনলাইনে থাকতে হয় তা শেখায়।</p>
+                
+                <p>সাইবার শাকিল এর কাজের মধ্যে রয়েছে: ওয়েবসাইট সিকিউরিটি অডিট, নেটওয়ার্ক ভালনারেবিলিটি অ্যাসেসমেন্ট, সোশ্যাল ইঞ্জিনিয়ারিং সচেতনতা তৈরি করা এবং বিভিন্ন হ্যাকিং টেকনিক সম্পর্কে লোকদের শিক্ষিত করা। তিনি নিয়মিতভাবে বিভিন্ন সেমিনার এবং লাইভ সেশনের মাধ্যমে তার জ্ঞান অন্যদের সাথে শেয়ার করেন।</p>
+                
+                <p>তার দর্শন হলো: "হ্যাকিং শিখুন সিস্টেম রক্ষা করতে, ধ্বংস করতে নয়।" তিনি সবসময় জোর দেন যে ইথিক্যাল হ্যাকিং এর মূল উদ্দেশ্য হলো সিস্টেমের নিরাপত্তা বৃদ্ধি করা, সিস্টেম ভাঙা নয়।</p>
+            </section>
+            
+            <!-- Silence Section -->
+            <section id="silence" class="section full-width">
+                <h2>নিরবতা: হ্যাকারদের মূল অস্ত্র</h2>
+                <p><span class="highlight">নিরবতা</span> হলো হ্যাকারদের অন্যতম প্রধান অস্ত্র। একজন দক্ষ হ্যাকার সবসময় নিরব ও গোপনীয়তা বজায় রেখে কাজ করে। তারা তাদের কার্যক্রম কভার করার জন্য বিভিন্ন টেকনিক ব্যবহার করে যাতে কেউ তাদের ট্রেস না করতে পারে।</p>
+                
+                <p>সাইবার আক্রমণে নিরবতা বজায় রাখার জন্য হ্যাকাররা বিভিন্ন মেথড ব্যবহার করে: লগ ফাইল মুছে ফেলা, আইপি অ্যাড্রেস ছদ্মবেশ ধারণ করা, VPN এবং টর নেটওয়ার্ক ব্যবহার করা, এনক্রিপ্টেড কমিউনিকেশন চ্যানেল ব্যবহার করা ইত্যাদি।</p>
+                
+                <p>নিরবতা শুধু আক্রমণকারীদের জন্যই নয়, ডিফেন্সিভ টিমের জন্যও গুরুত্বপূর্ণ। নিরাপত্তা বিশেষজ্ঞরা নিরবে কাজ করে হ্যাকারদের কার্যক্রম মনিটর করে এবং প্রয়োজনীয় পদক্ষেপ নেয়। তারা ইন্ট্রুশন ডিটেকশন সিস্টেম, সিকিউরিটি ইভেন্ট মনিটরিং এবং থ্রেট হান্টিং এর মাধ্যমে নিরব থাকা হ্যাকারদের শনাক্ত করে।</p>
+                
+                <div class="quote">
+                    "সাইবার জগতে, সবচেয়ে বড় হুমকি হলো সেই হ্যাকার যাকে আপনি শুনতে পাচ্ছেন না, দেখতে পাচ্ছেন না, কিন্তু সে আপনার সিস্টেমের ভেতরেই আছে।"
+                </div>
+                
+                <p>নিরবতা সম্পর্কে জ্ঞান রাখা প্রতিটি সাইবার নিরাপত্তা পেশাদারের জন্য অপরিহার্য। আপনি আক্রমণকারী হোন বা ডিফেন্ডার, নিরবতার গুরুত্ব উপলব্ধি করতে পারলে আপনি সাইবার জগতে অনেক এগিয়ে যাবেন।</p>
+            </section>
+        </div>
+    </div>
+    
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>CYBER-67 TEAM &copy; 2023 | সাইবার নিরাপত্তা জ্ঞান ও গবেষণা কেন্দ্র</p>
+            <p>এই ওয়েবসাইটটি শিক্ষামূলক উদ্দেশ্যে তৈরি করা হয়েছে। অনুমতি ছাড়া কোনো সিস্টেমে অনুপ্রবেশ করা বেআইনি।</p>
+            
+            <div class="warning">
+                সতর্কতা: এই সাইটে প্রদত্ত তথ্য শুধুমাত্র শিক্ষামূলক উদ্দেশ্যে। ইথিক্যাল হ্যাকিং শুধুমাত্র বৈধ সিস্টেমে মালিকের অনুমতিতে করা উচিত। বেআইনি হ্যাকিং কার্যক্রমের জন্য CYBER-67 TEAM দায়ী নয়।
+            </div>
+            
+            <p>যোগাযোগ: cybeshakil67.com | ফোন: +8801771705299</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Add interactive effect to sections
+        document.querySelectorAll('.section').forEach(section => {
+            section.addEventListener('mouseenter', function() {
+                this.style.boxShadow = '0 15px 35px rgba(0, 255, 204, 0.2)';
+            });
+            
+            section.addEventListener('mouseleave', function() {
+                this.style.boxShadow = '0 10px 25px rgba(0, 0, 0, 0.3)';
+            });
+        });
+        
+        // Dynamic year in footer
+        document.querySelector('footer p:first-child').innerHTML = 
+            `CYBER-67 TEAM &copy; ${new Date().getFullYear()} | সাইবার নিরাপত্তা জ্ঞান ও গবেষণা কেন্দ্র`;
+    </script>
+</body>
+</html>
